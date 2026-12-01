@@ -1,0 +1,8 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI/TimeButtons.uss?fileID=7433441132597879392&amp;guid=1ac1821a11c9e1244b291c779a73cb31&amp;type=3#TimeButtons"/>
+    <ui:VisualElement name="button-bar" class="button-bar">
+        <ui:Button name="btn-past" text="Past" class="time-button"/>
+        <ui:Button name="btn-present" text="Present" class="time-button"/>
+        <ui:Button name="btn-future" text="Futur" class="time-button"/>
+    </ui:VisualElement>
+</ui:UXML>
